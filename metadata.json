@@ -1,0 +1,6 @@
+{
+  "name": "MargenReal — Calculadora Meta Ads",
+  "description": "Calculadora de unit economics para anunciantes de Meta Ads: margen de contribución, CPA máximo, CPA objetivo, ROAS de equilibrio y simulador de ganancia neta real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
